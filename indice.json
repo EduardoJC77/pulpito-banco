@@ -1,7 +1,12 @@
 {
- "v": 202611211454,
+ "v": 202611301830,
  "app": "2.1",
  "sermoes": [
+  {
+   "id": "a-paz-da-cidade",
+   "titulo": "A paz da cidade",
+   "v": 1
+  },
   {
    "id": "a-vez-de-josue",
    "titulo": "A vez de Josué",
