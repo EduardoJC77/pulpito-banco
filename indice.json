@@ -1,5 +1,5 @@
 {
- "v": 202611301830,
+ "v": 202611301842,
  "app": "2.1",
  "sermoes": [
   {
@@ -10,6 +10,11 @@
   {
    "id": "a-vez-de-josue",
    "titulo": "A vez de Josué",
+   "v": 1
+  },
+  {
+   "id": "feitos-para-o-deserto",
+   "titulo": "Feitos para o deserto",
    "v": 1
   },
   {
